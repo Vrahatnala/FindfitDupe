@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindFit Chat</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/chat.css">
+</head>
+<body>
+    <div class="navbar-wrapper">
+        <div class="navbar">
+            <div class="logo">FINDFIT</div>
+            <div class="nav-menu">
+                <a href="home.html">Beranda</a>
+                <a href="event.html">Event</a>
+                <a href="friends.html">Teman</a>
+                <a href="pro.html">Pro</a>
+                <a href="chat.html" class="active">Chat</a>
+                <a href="profile.html">Profil</a>
+            </div>
+            <button class="logout-btn" onclick="logout()">Keluar</button>
+        </div>
+    </div>
+
+    <div class="chat-layout">
+        <div class="chat-sidebar">
+            <div class="search-box">
+                <input type="text" placeholder="Cari teman...">
+            </div>
+            <div class="section-title">Teman</div>
+            <div class="chat-list" id="friendContainer">
+                <div class="friend-item">
+                    <div class="avatar">B</div>
+                    <div class="friend-info">
+                        <div class="friend-name">Budi FindFit <span class="pro-badge">PRO</span></div>
+                        <div class="friend-status">Online</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="chat-area">
+            <div class="chat-top">
+                <div class="avatar">FF</div>
+                <div>
+                    <h3>FindFit Community</h3>
+                    <div class="online">Aktif sekarang</div>
+                </div>
+            </div>
+
+            <div class="messages" id="messages">
+                <div class="empty-chat">
+                    <h2>FindFit Chat</h2>
+                    <p>Mulai percakapan dengan partner olahraga kamu!</p>
+                </div>
+            </div>
+
+            <div class="chat-input">
+                    <div class="input-wrapper">
+                        <input type="text" id="messageInput" placeholder="Tulis pesan...">
+                    </div>
+                <button class="send-btn" id="sendBtn">Kirim</button>    
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="../js/chat.js?v=123"></script>
+</body>
+</html>

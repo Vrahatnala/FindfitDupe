@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindFit Teman</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="../css/friends.css">
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="logo">FINDFIT</div>
+        <div class="menu">
+            <a href="home.html">Beranda</a>
+            <a href="event.html">Event</a>
+            <a href="friends.html" class="active">Teman</a>
+            <a href="pro.html">Pro</a>
+            <a href="chat.html">Chat</a>
+            <a href="profile.html">Profil</a>
+        </div>
+        <button class="logout-btn" onclick="logout()">Keluar</button>
+    </div>
+
+    <div class="header">
+        <h1>Cari Teman Olahraga</h1>
+        <p>Temukan partner olahraga berdasarkan minat dan lokasi</p>
+    </div>
+
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Cari teman..." oninput="filterFriends()">
+
+        <select id="sportFilter" onchange="filterFriends()">
+            <option value="">Semua Olahraga</option>
+            <option>Sepak Bola</option>
+            <option>Futsal</option>
+            <option>Basket</option>
+            <option>Badminton</option>
+            <option>Bulu Tangkis</option>
+            <option>Tenis</option>
+            <option>Padel</option>
+            <option>Golf</option>
+            <option>Lari</option>
+            <option>Gym</option>
+            <option>Yoga</option>
+            <option>Renang</option>
+            <option>Voli</option>
+            <option>Baseball</option>
+            <option>Softball</option>
+            <option>Hiking</option>
+            <option>Sepeda</option>
+            <option>Skateboard</option>
+            <option>Seluncur Es</option>
+            <option>Muay Thai</option>
+            <option>Tinju</option>
+            <option>Karate</option>
+            <option>Taekwondo</option>
+        </select>
+
+        <select id="cityFilter" onchange="filterFriends()">
+            <option value="">Semua Kota</option>
+            <option>Banjarmasin</option>
+            <option>Banjarbaru</option>
+            <option>Jakarta</option>
+            <option>Bandung</option>
+            <option>Surabaya</option>
+            <option>Yogyakarta</option>
+            <option>Medan</option>
+            <option>Makassar</option>
+            <option>Semarang</option>
+            <option>Balikpapan</option>
+            <option>Samarinda</option>
+            <option>Palembang</option>
+            <option>Bogor</option>
+            <option>Depok</option>
+            <option>Tangerang</option>
+            <option>Bekasi</option>
+        </select>
+    </div>
+
+    <div id="loading" class="loading">Memuat teman dari Firebase...</div>
+
+    <div class="friends-grid" id="friendsGrid"></div>
+
+    <script type="module" src="../js/friends.js"></script>
+</body>
+</html>
